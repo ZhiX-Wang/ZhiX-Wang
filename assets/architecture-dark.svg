@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="456" viewBox="0 0 1200 456" role="img" aria-label="4-Doc Personal OS x Open-Source Human Architecture">
+  <defs>
+    <linearGradient id="arch-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121721"/>
+      <stop offset="100%" stop-color="#0b0e15"/>
+    </linearGradient>
+    <pattern id="arch-grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#e6edf3" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#9aa5b6"/>
+    </marker>
+    <marker id="arrow-blue-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#5890ff"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="1198" height="454" rx="10" fill="url(#arch-bg-dark)" stroke="#283142" stroke-width="1.2"/>
+  <rect x="2" y="2" width="1196" height="452" rx="9" fill="url(#arch-grid-dark)"/>
+
+  <!-- Header Bar -->
+  <rect x="38" y="30" width="8" height="8" rx="1.5" fill="#ff4d1a"/>
+  <text x="56" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#eef2f7">FIG 02 // 4-DOC PERSONAL OS × OPEN-SOURCE HUMAN ARCHITECTURE</text>
+  <text x="1162" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#8b98ac">PRIVATE 4-DOC OS  →  PRIVACY FIREWALL  →  PUBLIC LAYER</text>
+  <line x1="38" y1="54" x2="1162" y2="54" stroke="#e6edf3" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- ================================================= -->
+  <!-- COLUMN 1: PRIVATE LAYER (Google Drive 4-Doc OS)   -->
+  <!-- ================================================= -->
+  <rect x="38" y="72" width="356" height="314" rx="7" fill="#131924" stroke="#283244" stroke-width="1.2"/>
+  <path d="M 38 79 A 7 7 0 0 1 45 72 L 387 72 A 7 7 0 0 1 394 79 L 394 110 L 38 110 Z" fill="#1a2230"/>
+  <line x1="38" y1="110" x2="394" y2="110" stroke="#283244" stroke-width="1"/>
+
+  <text x="54" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#eef2f7">01 // PRIVATE LAYER</text>
+  <text x="378" y="95" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b98ac">Google Drive · 4-Doc OS</text>
+
+  <!-- Doc 1 -->
+  <rect x="52" y="122" width="328" height="50" rx="5" fill="#0d1118" stroke="#263042" stroke-width="1"/>
+  <rect x="52" y="122" width="3.5" height="50" rx="1.5" fill="#ff4d1a"/>
+  <text x="66" y="143" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#eef2f7">01  About_Me 静态宪章</text>
+  <text x="66" y="161" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8b98ac">Static Charter · Kernel &amp; Principles</text>
+  <rect x="314" y="135" width="54" height="22" rx="4" fill="#ff4d1a" fill-opacity="0.14" stroke="#ff4d1a" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="341" y="150" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#ff6b3d">LOCKED</text>
+
+  <!-- Doc 2 -->
+  <rect x="52" y="182" width="328" height="50" rx="5" fill="#0d1118" stroke="#263042" stroke-width="1"/>
+  <rect x="52" y="182" width="3.5" height="50" rx="1.5" fill="#6b778c"/>
+  <text x="66" y="203" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#eef2f7">02  动态语料库 (Monthly)</text>
+  <text x="66" y="221" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8b98ac">Dynamic Corpus · Raw Self-Utterances</text>
+  <rect x="314" y="195" width="54" height="22" rx="4" fill="#e6edf3" fill-opacity="0.06" stroke="#e6edf3" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="341" y="210" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#b0bccf">AUTO</text>
+
+  <!-- Doc 3 -->
+  <rect x="52" y="242" width="328" height="50" rx="5" fill="#0d1118" stroke="#263042" stroke-width="1"/>
+  <rect x="52" y="242" width="3.5" height="50" rx="1.5" fill="#6b778c"/>
+  <text x="66" y="263" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#eef2f7">03  作品与行动素材池</text>
+  <text x="66" y="281" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8b98ac">Works &amp; Seed Pool · Content / Proto</text>
+  <rect x="314" y="255" width="54" height="22" rx="4" fill="#e6edf3" fill-opacity="0.06" stroke="#e6edf3" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="341" y="270" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#b0bccf">AUTO</text>
+
+  <!-- Doc 4 -->
+  <rect x="52" y="302" width="328" height="50" rx="5" fill="#0d1118" stroke="#263042" stroke-width="1"/>
+  <rect x="52" y="302" width="3.5" height="50" rx="1.5" fill="#4b83ff"/>
+  <text x="66" y="323" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#eef2f7">04  每日主线与待办日志</text>
+  <text x="66" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8b98ac">Daily Mainline · Single-Thread Queue</text>
+  <rect x="314" y="315" width="54" height="22" rx="4" fill="#4b83ff" fill-opacity="0.16" stroke="#4b83ff" stroke-opacity="0.48" stroke-width="1"/>
+  <text x="341" y="330" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7aa4ff">HOT</text>
+
+  <text x="216" y="373" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#8b98ac">Single-Entry Capture · 3-Tier Permission Gate</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="396" y1="229" x2="442" y2="229" stroke="#9aa5b6" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
+  <rect x="401" y="205" width="38" height="16" rx="3" fill="#1a2230" stroke="#313d52" stroke-width="0.9"/>
+  <text x="420" y="216" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#c2cde0">SYNC</text>
+
+  <!-- ================================================= -->
+  <!-- COLUMN 2: SANITIZATION PROTOCOL (Privacy Firewall)-->
+  <!-- ================================================= -->
+  <rect x="446" y="72" width="308" height="314" rx="7" fill="#131924" stroke="#4a5870" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <path d="M 446 79 A 7 7 0 0 1 453 72 L 747 72 A 7 7 0 0 1 754 79 L 754 110 L 446 110 Z" fill="#1a2230"/>
+  <line x1="446" y1="110" x2="754" y2="110" stroke="#283244" stroke-width="1"/>
+
+  <text x="462" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#eef2f7">02 // PRIVACY FIREWALL</text>
+  <text x="738" y="95" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b98ac">脱敏协议</text>
+
+  <!-- Stripped Box -->
+  <rect x="460" y="122" width="280" height="108" rx="5" fill="#0d1118" stroke="#263042" stroke-width="1"/>
+  <rect x="460" y="122" width="3.5" height="108" rx="1.5" fill="#ff4d1a"/>
+  <text x="474" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#ff6b3d">STRIPPED // REDLINE FILTER</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#9aa5b6">
+    <text x="474" y="162">× Geo-location &amp; personal schedule</text>
+    <text x="474" y="180">× Private contacts, phone &amp; diaries</text>
+    <text x="474" y="198">× 3rd-party NDA, keys &amp; credentials</text>
+    <text x="474" y="216">× Unfiltered AI-generated reply noise</text>
+  </g>
+
+  <!-- Preserved Box -->
+  <rect x="460" y="244" width="280" height="108" rx="5" fill="#0d1118" stroke="#263042" stroke-width="1"/>
+  <rect x="460" y="244" width="3.5" height="108" rx="1.5" fill="#4b83ff"/>
+  <text x="474" y="263" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#7aa4ff">PRESERVED // LIVE SIGNAL</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e9f4">
+    <text x="474" y="284">✓ First-principles &amp; system rules</text>
+    <text x="474" y="302">✓ Human-processed thought slices</text>
+    <text x="474" y="320">✓ Public targets &amp; execution queue</text>
+    <text x="474" y="338">✓ Prototypes, essays &amp; code loops</text>
+  </g>
+
+  <text x="600" y="373" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#8b98ac">No Empty Templates · Live Production Data</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="756" y1="229" x2="802" y2="229" stroke="#9aa5b6" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
+  <rect x="760" y="205" width="40" height="16" rx="3" fill="#1a2230" stroke="#313d52" stroke-width="0.9"/>
+  <text x="780" y="216" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#c2cde0">SHIP</text>
+
+  <!-- ================================================= -->
+  <!-- COLUMN 3: PUBLIC LAYER (GitHub + unicornthu.com)  -->
+  <!-- ================================================= -->
+  <rect x="806" y="72" width="356" height="314" rx="7" fill="#131924" stroke="#283244" stroke-width="1.2"/>
+  <path d="M 806 79 A 7 7 0 0 1 813 72 L 1155 72 A 7 7 0 0 1 1162 79 L 1162 110 L 806 110 Z" fill="#1a2230"/>
+  <line x1="806" y1="110" x2="1162" y2="110" stroke="#283244" stroke-width="1"/>
+
+  <text x="822" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#eef2f7">03 // PUBLIC LAYER</text>
+  <text x="1146" y="95" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b98ac">GitHub + Web</text>
+
+  <!-- Public Card 1 -->
+  <rect x="820" y="122" width="328" height="68" rx="5" fill="#0d1118" stroke="#263042" stroke-width="1"/>
+  <text x="836" y="143" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#eef2f7">GITHUB // ZhiX-Wang</text>
+  <text x="836" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#a8b4c6">Open-source personal OS specs &amp; scripts</text>
+  <text x="836" y="179" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#7d8a9f">SQLite mining · AI workflows · Prototypes</text>
+
+  <!-- Public Card 2 -->
+  <rect x="820" y="203" width="328" height="68" rx="5" fill="#0d1118" stroke="#263042" stroke-width="1"/>
+  <text x="836" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#eef2f7">WEB TERMINAL // unicornthu.com</text>
+  <text x="836" y="243" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#a8b4c6">Interactive 3D node &amp; selected works orbit</text>
+  <text x="836" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#7d8a9f">Charter · Live corpus · Wallbreaker Q&amp;A</text>
+
+  <!-- Public Card 3 -->
+  <rect x="820" y="284" width="328" height="68" rx="5" fill="#0d1118" stroke="#263042" stroke-width="1"/>
+  <text x="836" y="305" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#7aa4ff">AGENT-NATIVE // /llms.txt · /rss.xml</text>
+  <text x="836" y="324" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#a8b4c6">Structured plain-text feed for AI agents</text>
+  <text x="836" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#7d8a9f">Direct machine ingestion with zero noise</text>
+
+  <text x="984" y="373" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#8b98ac">Moat = Iteration Speed × Taste × Execution</text>
+
+  <!-- ================================================= -->
+  <!-- BOTTOM FEEDBACK LOOP                              -->
+  <!-- ================================================= -->
+  <path d="M 984 386 L 984 418 Q 984 424 978 424 L 222 424 Q 216 424 216 418 L 216 392" fill="none" stroke="#5890ff" stroke-opacity="0.75" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#arrow-blue-dark)"/>
+  <rect x="304" y="411" width="592" height="26" rx="4" fill="#141b28" stroke="#2d3b54" stroke-width="1"/>
+  <text x="600" y="428" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.6" fill="#7aa4ff">FEEDBACK LOOP // AUDIENCE SIGNALS &amp; COMMENT MINING → NEXT-CYCLE ITERATION</text>
+</svg>

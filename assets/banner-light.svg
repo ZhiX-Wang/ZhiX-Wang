@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Zhi-Xu Wang // UNICORN-01 — Open-Source Human &amp; AI Builder">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eceff4"/>
+      <stop offset="55%" stop-color="#e2e7ef"/>
+      <stop offset="100%" stop-color="#d7dde7"/>
+    </linearGradient>
+    <linearGradient id="droplet-metal-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#c8d1de"/>
+      <stop offset="100%" stop-color="#4c5768"/>
+    </linearGradient>
+    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#11151b" stroke-opacity="0.045" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#11151b" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Surface -->
+  <rect x="1" y="1" width="1198" height="318" rx="10" fill="url(#bg-light)" stroke="#c2cbd7" stroke-width="1.2"/>
+  <rect x="2" y="2" width="1196" height="316" rx="9" fill="url(#grid-light)"/>
+
+  <!-- Corner Registration Marks -->
+  <g stroke="#11151b" stroke-opacity="0.28" stroke-width="1.2" fill="none">
+    <path d="M 20 32 L 20 20 L 32 20"/>
+    <path d="M 1168 20 L 1180 20 L 1180 32"/>
+    <path d="M 20 288 L 20 300 L 32 300"/>
+    <path d="M 1168 300 L 1180 300 L 1180 288"/>
+  </g>
+
+  <!-- Top Telemetry Row -->
+  <circle cx="62" cy="48" r="9" fill="#d93800" fill-opacity="0.16"/>
+  <circle cx="62" cy="48" r="4" fill="#d93800"/>
+  <text x="80" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.4" fill="#11151b">NODE 01 // UNICORN-01</text>
+  <line x1="278" y1="42" x2="278" y2="54" stroke="#11151b" stroke-opacity="0.22" stroke-width="1"/>
+  <text x="294" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.1" fill="#4b5565">TSINGHUA UNIVERSITY</text>
+  <line x1="468" y1="42" x2="468" y2="54" stroke="#11151b" stroke-opacity="0.22" stroke-width="1"/>
+  <text x="484" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.1" fill="#4b5565">COMPUTATIONAL LAW</text>
+
+  <text x="1144" y="52" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#586272">SYS.STATUS : ACTIVE</text>
+
+  <!-- Primary Identity Lockup -->
+  <text x="56" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8" fill="#11151b">ZHI-XU WANG</text>
+  <line x1="406" y1="95" x2="406" y2="136" stroke="#11151b" stroke-opacity="0.22" stroke-width="1.2"/>
+  <text x="428" y="128" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="4" fill="#3c4553">王智旭</text>
+
+  <!-- Subtitle -->
+  <text x="56" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500" letter-spacing="1.4" fill="#3c4553">OPEN-SOURCE HUMAN  ·  AI BUILDER  ·  CARBON EXECUTION NODE</text>
+
+  <!-- Divider with Signal Accent -->
+  <line x1="56" y1="204" x2="770" y2="204" stroke="#11151b" stroke-opacity="0.16" stroke-width="1"/>
+  <line x1="56" y1="204" x2="96" y2="204" stroke="#d93800" stroke-width="2.2"/>
+
+  <!-- Bottom Spec Strip -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <text x="56" y="236" font-size="10.5" letter-spacing="1.3" fill="#5d6878">TERMINAL</text>
+    <text x="56" y="261" font-size="14.5" font-weight="600" fill="#11151b">unicornthu.com</text>
+
+    <line x1="258" y1="226" x2="258" y2="266" stroke="#11151b" stroke-opacity="0.14" stroke-width="1"/>
+    <text x="282" y="236" font-size="10.5" letter-spacing="1.3" fill="#5d6878">OPERATING SYSTEM</text>
+    <text x="282" y="261" font-size="14.5" font-weight="600" fill="#11151b">4-Doc Personal OS</text>
+
+    <line x1="504" y1="226" x2="504" y2="266" stroke="#11151b" stroke-opacity="0.14" stroke-width="1"/>
+    <text x="528" y="236" font-size="10.5" letter-spacing="1.3" fill="#5d6878">EXECUTION LOOP</text>
+    <text x="528" y="261" font-size="14.5" font-weight="600" fill="#11151b">Context → System → Code</text>
+  </g>
+
+  <!-- Right Geometric Emblem: Sophon Rings + Mirror Droplet -->
+  <g transform="translate(986, 162)">
+    <!-- Outer Measurement Ring -->
+    <circle cx="0" cy="0" r="94" fill="none" stroke="#11151b" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="2 6"/>
+    <!-- Middle Structural Ring -->
+    <circle cx="0" cy="0" r="70" fill="none" stroke="#11151b" stroke-opacity="0.28" stroke-width="1"/>
+    <!-- Inner Calibrated Arc Ring -->
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#11151b" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="16 8"/>
+
+    <!-- Axis Crosshairs -->
+    <g stroke="#11151b" stroke-opacity="0.24" stroke-width="1">
+      <line x1="-108" y1="0" x2="-82" y2="0"/>
+      <line x1="82" y1="0" x2="108" y2="0"/>
+      <line x1="0" y1="-108" x2="0" y2="-82"/>
+      <line x1="0" y1="82" x2="0" y2="108"/>
+    </g>
+
+    <!-- Orbital Path -->
+    <ellipse cx="0" cy="0" rx="108" ry="34" fill="none" stroke="#11151b" stroke-opacity="0.34" stroke-width="1" transform="rotate(-24)"/>
+    <ellipse cx="0" cy="0" rx="108" ry="34" fill="none" stroke="#1652f0" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="6 8" transform="rotate(24)"/>
+
+    <!-- Center Mirror Droplet Silhouette -->
+    <path d="M 0 -30 C 16 -10 22 6 18 18 C 14 28 6 32 0 32 C -6 32 -14 28 -18 18 C -22 6 -16 -10 0 -30 Z" fill="url(#droplet-metal-light)" stroke="#11151b" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M -3 -16 C -8 -4 -10 6 -8 14" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- Orbital Telemetry Nodes -->
+    <circle cx="-94" cy="40" r="4" fill="#d93800"/>
+    <circle cx="94" cy="-40" r="3.5" fill="#1652f0"/>
+    <circle cx="52" cy="48" r="3" fill="#11151b"/>
+  </g>
+
+  <text x="986" y="288" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#5d6878">FIG 01 // DROPLET TELEMETRY</text>
+</svg>
