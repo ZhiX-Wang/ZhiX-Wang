@@ -8,16 +8,14 @@
 
 ### 我在做什么
 
-- **四文档个人系统**：用 Google Drive 里的四份纯文本文档管理长期原则、日常思考、选题素材和每日主线，剥离隐私后，把这套结构和正在运转的内容公开出来。
-- **日常小工具**：从自己的真实需求出发做一些轻量化原型，包括抖音评论语义分析、餐前饮食蛋白记录、徒步 GPX 3D 等高线生成、历史语料重复念头检测。
-- **内容与复盘**：把折腾 AI 协作和个人系统的过程如实记录下来，靠评论区的真实问题推动下一轮迭代。
+- **开源大脑（四文档系统）**：用四份纯文本文档管理长期原则、每日主线、日常思考和作品素材，每天凌晨自动脱敏同步到 GitHub 与飞书知识库。
+- **双端个人终端**：用 Three.js 和 Blender 做了给人看交互、给 AI 读 `/llms.txt` 的个人网站，已完整开源。
+- **内容与风格工具**：基于 5.7 万条纯个人发言提炼语言风格插件，配合本地评论抓取与防风控分批回评，把折腾 AI 协作的真实过程记录下来。
 
-### 代表项目
+### 开源项目
 
-- [四文档人生操作系统](https://unicornthu.com/#act-works) — 四份纯文本接管长期思考与每日复盘
-- [抖音评论语义挖掘引擎](https://unicornthu.com/#act-works) — 本地 SQLite 入库 22 条作品与 777 条评论，跨视频聚类找真问题
-- [徒步 3D 等高线纪念品生成器](https://unicornthu.com/#act-works) — 导入 GPX 轨迹生成 3D 山体等高线
-- [AI 餐前饮食干预助手](https://unicornthu.com/#act-works) — 动筷前拍餐盘估算蛋白缺口，减少事后记账摩擦
+- [open-brain](https://github.com/ZhiX-Wang/open-brain) — 四文档个人操作系统脱敏镜像，每日凌晨 02:00 自动同步（另见 [飞书开源大脑知识库](https://wcnpdpmv56yv.feishu.cn/wiki/ArtswK97Bi5WWKksPNbcNQtInqf)）
+- [unicorn-terminal](https://github.com/ZhiX-Wang/unicorn-terminal) — `unicornthu.com` 完整源码（Three.js + Blender 3D 交互 + `/llms.txt` 协议 + 零依赖计数后端）
 
 ### 常用工具
 
